@@ -1,0 +1,17 @@
+C:\Users\clari\source\repos\Propiedades\Propiedades\bin\Debug\net8.0-windows\Propiedades.exe
+C:\Users\clari\source\repos\Propiedades\Propiedades\bin\Debug\net8.0-windows\Propiedades.deps.json
+C:\Users\clari\source\repos\Propiedades\Propiedades\bin\Debug\net8.0-windows\Propiedades.runtimeconfig.json
+C:\Users\clari\source\repos\Propiedades\Propiedades\bin\Debug\net8.0-windows\Propiedades.dll
+C:\Users\clari\source\repos\Propiedades\Propiedades\bin\Debug\net8.0-windows\Propiedades.pdb
+C:\Users\clari\source\repos\Propiedades\Propiedades\obj\Debug\net8.0-windows\Propiedades.Form1.resources
+C:\Users\clari\source\repos\Propiedades\Propiedades\obj\Debug\net8.0-windows\Propiedades.Properties.Resources.resources
+C:\Users\clari\source\repos\Propiedades\Propiedades\obj\Debug\net8.0-windows\Propiedades.csproj.GenerateResource.cache
+C:\Users\clari\source\repos\Propiedades\Propiedades\obj\Debug\net8.0-windows\Propiedades.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\clari\source\repos\Propiedades\Propiedades\obj\Debug\net8.0-windows\Propiedades.AssemblyInfoInputs.cache
+C:\Users\clari\source\repos\Propiedades\Propiedades\obj\Debug\net8.0-windows\Propiedades.AssemblyInfo.cs
+C:\Users\clari\source\repos\Propiedades\Propiedades\obj\Debug\net8.0-windows\Propiedades.csproj.CoreCompileInputs.cache
+C:\Users\clari\source\repos\Propiedades\Propiedades\obj\Debug\net8.0-windows\Propiedades.dll
+C:\Users\clari\source\repos\Propiedades\Propiedades\obj\Debug\net8.0-windows\refint\Propiedades.dll
+C:\Users\clari\source\repos\Propiedades\Propiedades\obj\Debug\net8.0-windows\Propiedades.pdb
+C:\Users\clari\source\repos\Propiedades\Propiedades\obj\Debug\net8.0-windows\Propiedades.genruntimeconfig.cache
+C:\Users\clari\source\repos\Propiedades\Propiedades\obj\Debug\net8.0-windows\ref\Propiedades.dll

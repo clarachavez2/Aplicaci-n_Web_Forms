@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\clari\\source\\repos\\Propiedades\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C2DC70C-43BC-4D10-9125-03FF28C39F95}|Propiedades\\Propiedades.csproj|c:\\users\\clari\\source\\repos\\propiedades\\propiedades\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2C2DC70C-43BC-4D10-9125-03FF28C39F95}|Propiedades\\Propiedades.csproj|solutionrelative:propiedades\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C2DC70C-43BC-4D10-9125-03FF28C39F95}|Propiedades\\Propiedades.csproj|c:\\users\\clari\\source\\repos\\propiedades\\propiedades\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C2DC70C-43BC-4D10-9125-03FF28C39F95}|Propiedades\\Propiedades.csproj|solutionrelative:propiedades\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C2DC70C-43BC-4D10-9125-03FF28C39F95}|Propiedades\\Propiedades.csproj|c:\\users\\clari\\source\\repos\\propiedades\\propiedades\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C2DC70C-43BC-4D10-9125-03FF28C39F95}|Propiedades\\Propiedades.csproj|solutionrelative:propiedades\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\clari\\source\\repos\\Propiedades\\Propiedades\\Program.cs",
+              "RelativeDocumentMoniker": "Propiedades\\Program.cs",
+              "ToolTip": "C:\\Users\\clari\\source\\repos\\Propiedades\\Propiedades\\Program.cs",
+              "RelativeToolTip": "Propiedades\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T19:43:57.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\clari\\source\\repos\\Propiedades\\Propiedades\\Form1.cs",
+              "RelativeDocumentMoniker": "Propiedades\\Form1.cs",
+              "ToolTip": "C:\\Users\\clari\\source\\repos\\Propiedades\\Propiedades\\Form1.cs",
+              "RelativeToolTip": "Propiedades\\Form1.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwC0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T19:40:57.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\clari\\source\\repos\\Propiedades\\Propiedades\\Form1.cs",
+              "RelativeDocumentMoniker": "Propiedades\\Form1.cs",
+              "ToolTip": "C:\\Users\\clari\\source\\repos\\Propiedades\\Propiedades\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Propiedades\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T19:29:45.043Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
